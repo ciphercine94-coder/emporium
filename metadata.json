@@ -1,0 +1,7 @@
+{
+  "name": "Tile & Ceramic Emporium",
+  "description": "Your one-stop shop for high-quality tiles and ceramic products, inspired by IKEA's design and scale, offering a wide range of stylish and durable options for every space.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
